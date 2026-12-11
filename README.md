@@ -1,0 +1,113 @@
+# Work Portfolio — Shengkai Ni
+
+**Applicant for MSc in Artificial Intelligence and Digital Media (AIDM), Hong Kong Baptist University**
+
+[![GitHub](https://img.shields.io/badge/GitHub-moonfreeee-181717?style=flat-square&logo=github)](https://github.com/moonfreeee)
+[![Email](https://img.shields.io/badge/Email-sasaberrr%40163.com-0066cc?style=flat-square&logo=maildotru)](mailto:sasaberrr@163.com)
+[![AIGC Film](https://img.shields.io/badge/Watch%20AIGC%20Film-Google%20Drive-34A853?style=flat-square&logo=googledrive)](https://drive.google.com/drive/folders/1LWziFNA9f0lehP9OboSL57JDCEuGx4Zs?usp=drive_link)
+
+Welcome to my curated work portfolio. My work sits at the intersection of **Generative AI (AIGC) storytelling**, **AI-powered product UI/UX design**, and **full-stack web software engineering**. This repository serves as a central hub linking my hosted code repositories, online film demonstration, and interactive UI/UX design galleries.
+
+---
+
+## Portfolio Overview
+
+| # | Project | Category | Key Tools & Tech Stack | Role | Links |
+| :-: | :--- | :--- | :--- | :--- | :--- |
+| **01** | ***Hello, World!* (`你好，世界！`)** | AIGC Animated Short Film *(3rd Prize, 17th Lanqiao Cup)* | Seedance 2.0, Suno, UVR, IndexTTS, CapCut Pro | Co-Creator (Acts II & III Generation, Editing, Music, Voice Conversion) | [Watch Full Film (Google Drive)](https://drive.google.com/drive/folders/1LWziFNA9f0lehP9OboSL57JDCEuGx4Zs?usp=drive_link) · [Storyboard & Breakdown](docs/hello-world-aigc.md) |
+| **02** | **Fractal & BEME AI Smart-Glasses Ecosystem** | AI Product & Cross-Platform UI/UX Design | JS Design (即时设计), AI Voice Training UX, MCP Integration UX | UI/UX & Product Designer *(commercialized codebase under private intranet)* | [Full 14-Screen Design Gallery](docs/fractal-beme-ai-ecosystem.md) |
+| **03** | **Software Development Office Management System (`OA-plan`)** | Full-Stack Web App + UI/UX Prototype | Vue 3, Node.js, Express, SQL Server, REST API, JS Design | Full-Stack Developer & UI Designer | [GitHub Repository](https://github.com/moonfreeee/OA-plan) · [UI & System Walkthrough](docs/web-systems-and-opensource.md#1-software-development-office-management-system-oa-plan--stitp) |
+| **04** | **Digital Media Student Showcase Platform** | Digital Media Web Platform + UI/UX Prototype | Vue 3, Vite, Responsive UI, JS Design | Frontend Developer & UI Designer | [GitHub Repository](https://github.com/moonfreeee/moive-collect-to-show) · [UI & Platform Walkthrough](docs/web-systems-and-opensource.md#2-digital-media-student-showcase-platform) |
+| **05** | **`cc-switch-remote` (Open-Source Contribution)** | Desktop AI Tooling (P2P CLI Routing) | Tauri 2, React, TypeScript, Rust | Frontend & UX Contributor (Onboarding Guided Tour & Layout Polish) | [GitHub Repository](https://github.com/zz920/cc-switch-remote) · [Contribution Details](docs/web-systems-and-opensource.md#3-open-source-contribution-cc-switch-remote) |
+| **06** | **Selected Visual & Game UI Explorations** | Game UI & Mobile Utility Design | JS Design, Visual Systems, HUD Design | Independent UI Designer | [BLUE Fighting Game & MaiTix Gallery](docs/ui-explorations.md) |
+
+---
+
+## 01. *Hello, World!* — AIGC Animated Short Film
+
+> **Award:** Third Prize in AIGC Micro-Short Drama, 17th Lanqiao Cup Visual Arts Competition (September 2026)  
+> **Full 5-Minute Film (1080p MP4):** [Watch / Download on Google Drive](https://drive.google.com/drive/folders/1LWziFNA9f0lehP9OboSL57JDCEuGx4Zs?usp=drive_link)
+
+Inspired by the programmer's classic first line of code (`"Hello, World!"`), this 5-minute anime-style AIGC short film reimagines the phrase as a metaphor for civilizational renewal and the persistence of life. Set on a post-apocalyptic Earth, a small android inherits a potted seed from her former owner and embarks on a final journey across ruins before her battery runs out—until a single tear awakens the sprout and brings life back to Shelter 02.
+
+* **Multi-Modal AIGC Pipeline:** Video synthesis (**Seedance 2.0**), original soundtrack generation (**Suno**), stem separation (**Ultimate Vocal Remover**), narration synthesis (**IndexTTS**), and post-production compositing & editing (**CapCut Pro**).
+* **My Contribution:** Visual asset generation for Acts II and III, full post-production editing, music integration, and AI voice conversion.
+
+| Act I — Awakening | Act II — Rain & Butterflies | Act II — Moonlit Journey | Epilogue — Rebirth |
+| :---: | :---: | :---: | :---: |
+| ![Awakening](assets/hello-world/01_awakening.jpg) | ![Rain & Butterflies](assets/hello-world/03_rain_butterflies.jpg) | ![Moonlit Journey](assets/hello-world/04_moonlit_journey.jpg) | ![Rebirth](assets/hello-world/06_rebirth_epilogue.jpg) |
+
+👉 **[Read Full Storyboard, 6 Keyframes & Production Notes →](docs/hello-world-aigc.md)**
+
+---
+
+## 02. Fractal & BEME — AI Smart-Glasses Companion Ecosystem (UI/UX)
+
+A cross-platform AI product design suite created for a collaborative smart-glasses initiative *(note: the production engineering codebase transitioned to commercial/private intranet deployment; this portfolio showcases the complete desktop and mobile UI/UX prototypes I designed)*:
+
+* **Fractal (Desktop/Web AI Voice Assistant — 48 screens total, 8 curated):** Combines an interactive voice simulator, smart-glasses device pairing, custom AI voice-model training workflow, voice bank management, and **MCP (Model Context Protocol)** tool subscription management.
+* **BEME Futuristic Labs (Mobile Companion App — 37 screens total, 6 curated):** Extends the smart-glasses experience on mobile with multimodal AI chat (voice & image input), real-time speech translation, visual food calorie & nutrition recognition, and Bluetooth glasses discovery.
+
+| Fractal — Landing & Value Prop | Fractal — Custom AI Voice Bank | Fractal — Voice Model Training | Fractal — MCP Subscription |
+| :---: | :---: | :---: | :---: |
+| ![Fractal Landing](assets/fractal/01_landing.jpg) | ![Fractal Voice Library](assets/fractal/05_voice_library.jpg) | ![Fractal Voice Training](assets/fractal/06_custom_voice_training.jpg) | ![Fractal MCP](assets/fractal/08_mcp_subscription.jpg) |
+
+| BEME — AI Voice Chat | BEME — AI Services Hub | BEME — Real-Time Translation | BEME — Visual Calorie AI | BEME — Smart Glasses Pairing |
+| :---: | :---: | :---: | :---: | :---: |
+| ![BEME Chat](assets/beme/02_ai_voice_chat.jpg) | ![BEME Hub](assets/beme/03_services_hub.jpg) | ![BEME Translate](assets/beme/04_live_translation.jpg) | ![BEME Calorie](assets/beme/05_calorie_recognition.jpg) | ![BEME Pairing](assets/beme/06_glasses_pairing.jpg) |
+
+👉 **[Explore Full 14-Screen Fractal & BEME Design Gallery →](docs/fractal-beme-ai-ecosystem.md)**
+
+---
+
+## 03. Full-Stack & Digital Media Web Engineering
+
+### A. Software Development Office Management System (`OA-plan` / STITP)
+* **Source Code:** [github.com/moonfreeee/OA-plan](https://github.com/moonfreeee/OA-plan)
+* **Stack:** Vue 3 · Node.js (Express) · Microsoft SQL Server · JWT Auth · Standalone Mock Demo Mode
+* **Scope:** End-to-end delivery from a 19-screen UI prototype to a full-stack B/S management platform supporting daily check-in dashboards, 4-dimensional member evaluation, 3-column team Kanban boards, chapter-based course learning, and admin approval workflows.
+
+| Member Dashboard | Team Task Kanban | Evaluation System | Course Learning |
+| :---: | :---: | :---: | :---: |
+| ![OA Dashboard](assets/oa-plan/02_dashboard.jpg) | ![OA Team Kanban](assets/oa-plan/04_team_kanban.jpg) | ![OA Evaluation](assets/oa-plan/03_evaluation.jpg) | ![OA Courses](assets/oa-plan/05_course_learning.jpg) |
+
+### B. Digital Media Student Showcase Platform (`moive-collect-to-show`)
+* **Source Code:** [github.com/moonfreeee/moive-collect-to-show](https://github.com/moonfreeee/moive-collect-to-show)
+* **Stack:** Vue 3 · Vite · Responsive Frontend Architecture
+* **Scope:** Designed and built specifically for Digital Media undergraduates to publish, tag, and browse multi-format creative works across video, animation, UI design, software, audio, and illustration (20 UI prototype screens + Vue 3 frontend implementation).
+
+| Landing Page | Creative Discovery Feed | Multi-Format Upload | Creator Profile |
+| :---: | :---: | :---: | :---: |
+| ![Showcase Landing](assets/movie-showcase/01_landing.jpg) | ![Showcase Feed](assets/movie-showcase/02_discovery_feed.jpg) | ![Showcase Upload](assets/movie-showcase/04_upload_categories.jpg) | ![Showcase Profile](assets/movie-showcase/06_creator_profile.jpg) |
+
+### C. Open-Source Contribution — `cc-switch-remote`
+* **Source Code:** [github.com/zz920/cc-switch-remote](https://github.com/zz920/cc-switch-remote)
+* **Role:** Frontend & UX Contributor *(Tauri 2 + React + Rust)*
+* **Contribution:** Participated in UI/UX polish for a P2P AI CLI routing desktop application, implementing a first-run onboarding guided tour and refining frontend layout components.
+
+👉 **[View Full System & Engineering Walkthrough →](docs/web-systems-and-opensource.md)**
+
+---
+
+## 04. Selected Visual & Game UI Explorations
+
+* **BLUE Fighting Game UI Concept (8 screens, 4 curated):** High-energy anime fighting-game interface exploring title screens, 2-player character selection rosters, match loading states, and in-game combat HUD layout.
+* **MaiTix Mobile Utility App (12 screens, 4 curated):** Compact rhythm-game player companion featuring B50 score lookup, profile card rendering, and modular tool navigation.
+
+| BLUE — Title Screen | BLUE — Character Select | BLUE — Combat HUD | MaiTix — Main Dashboard | MaiTix — Player Card |
+| :---: | :---: | :---: | :---: | :---: |
+| ![BLUE Title](assets/blue-game/01_title.jpg) | ![BLUE Select](assets/blue-game/02_character_select.jpg) | ![BLUE HUD](assets/blue-game/04_combat_hud.jpg) | ![MaiTix Home](assets/maitix/03_dashboard.jpg) | ![MaiTix Card](assets/maitix/04_profile_card.jpg) |
+
+👉 **[View Full Visual & Game UI Gallery →](docs/ui-explorations.md)**
+
+---
+
+## Honors, Awards & Media Qualifications
+
+*(Official scanned certificates are compiled in the submitted PDF portfolio for admissions review.)*
+
+* **Third Prize (AIGC Micro-Short Drama)** — 17th Lanqiao Cup Visual Arts Competition (*Hello, World!*), College of Computer Engineering, Tongda College of NJUPT *(Sep 2026)*
+* **Second Prize** — 7th National College Computer Ability Challenge (College Preliminary), Tongda College of NJUPT *(Nov 2025)*
+* **Third Prize** — "English Association Cup" English Dubbing Competition, Tongda College of NJUPT *(May 2025)*
+* **Academic Progress Award** — 2023–2024 Academic Year, Tongda College of NJUPT *(Dec 2024)*
+* **Broadcasting Department Staff** — "Voice of Tongda" Campus Radio Station, Tongda College of NJUPT *(Sep 2023 – Sep 2024)*
