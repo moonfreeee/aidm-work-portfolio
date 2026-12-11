@@ -3,7 +3,7 @@
 **Applicant for MSc in Artificial Intelligence and Digital Media (AIDM), Hong Kong Baptist University**
 
 [![GitHub](https://img.shields.io/badge/GitHub-moonfreeee-181717?style=flat-square&logo=github)](https://github.com/moonfreeee)
-[![Email](https://img.shields.io/badge/Email-sasaberrr%40163.com-0066cc?style=flat-square&logo=maildotru)](mailto:sasaberrr@163.com)
+[![Email](https://img.shields.io/badge/Email-shaotianni%40163.com-0066cc?style=flat-square&logo=maildotru)](mailto:shaotianni@163.com)
 [![AIGC Film](https://img.shields.io/badge/Watch%20AIGC%20Film-Google%20Drive-34A853?style=flat-square&logo=googledrive)](https://drive.google.com/drive/folders/1LWziFNA9f0lehP9OboSL57JDCEuGx4Zs?usp=drive_link)
 
 Welcome to my curated work portfolio. My work sits at the intersection of **Generative AI (AIGC) storytelling**, **AI-powered product UI/UX design**, and **full-stack web software engineering**. This repository serves as a central hub linking my hosted code repositories, online film demonstration, and interactive UI/UX design galleries.
@@ -17,7 +17,7 @@ Welcome to my curated work portfolio. My work sits at the intersection of **Gene
 | **01** | ***Hello, World!* (`你好，世界！`)** | AIGC Animated Short Film *(3rd Prize, 17th Lanqiao Cup)* | Seedance 2.0, Suno, UVR, IndexTTS, CapCut Pro | Co-Creator (Acts II & III Generation, Editing, Music, Voice Conversion) | [Watch Full Film (Google Drive)](https://drive.google.com/drive/folders/1LWziFNA9f0lehP9OboSL57JDCEuGx4Zs?usp=drive_link) · [Storyboard & Breakdown](docs/hello-world-aigc.md) |
 | **02** | **Fractal & BEME AI Smart-Glasses Ecosystem** | AI Product & Cross-Platform UI/UX Design | JS Design (即时设计), AI Voice Training UX, MCP Integration UX | UI/UX & Product Designer *(commercialized codebase under private intranet)* | [Full 14-Screen Design Gallery](docs/fractal-beme-ai-ecosystem.md) |
 | **03** | **Software Development Office Management System (`OA-plan`)** | Full-Stack Web App + UI/UX Prototype | Vue 3, Node.js, Express, SQL Server, REST API, JS Design | Full-Stack Developer & UI Designer | [GitHub Repository](https://github.com/moonfreeee/OA-plan) · [UI & System Walkthrough](docs/web-systems-and-opensource.md#1-software-development-office-management-system-oa-plan--stitp) |
-| **04** | **Digital Media Student Showcase Platform** | Digital Media Web Platform + UI/UX Prototype | Vue 3, Vite, Responsive UI, JS Design | Frontend Developer & UI Designer | [GitHub Repository](https://github.com/moonfreeee/moive-collect-to-show) · [UI & Platform Walkthrough](docs/web-systems-and-opensource.md#2-digital-media-student-showcase-platform) |
+| **04** | **Digital Media Student Showcase Platform** | Digital Media Web Platform + UI/UX Prototype | Vue 3, Vite, Responsive UI, JS Design | Frontend Developer & UI Designer | [GitHub Repository](https://github.com/moonfreeee/movie-collect-to-show) · [UI & Platform Walkthrough](docs/web-systems-and-opensource.md#2-digital-media-student-showcase-platform) |
 | **05** | **`cc-switch-remote` (Open-Source Contribution)** | Desktop AI Tooling (P2P CLI Routing) | Tauri 2, React, TypeScript, Rust | Frontend & UX Contributor (Onboarding Guided Tour & Layout Polish) | [GitHub Repository](https://github.com/zz920/cc-switch-remote) · [Contribution Details](docs/web-systems-and-opensource.md#3-open-source-contribution-cc-switch-remote) |
 | **06** | **Selected Visual & Game UI Explorations** | Game UI & Mobile Utility Design | JS Design, Visual Systems, HUD Design | Independent UI Designer | [BLUE Fighting Game & MaiTix Gallery](docs/ui-explorations.md) |
 
@@ -71,8 +71,8 @@ A cross-platform AI product design suite created for a collaborative smart-glass
 | :---: | :---: | :---: | :---: |
 | ![OA Dashboard](assets/oa-plan/02_dashboard.jpg) | ![OA Team Kanban](assets/oa-plan/04_team_kanban.jpg) | ![OA Evaluation](assets/oa-plan/03_evaluation.jpg) | ![OA Courses](assets/oa-plan/05_course_learning.jpg) |
 
-### B. Digital Media Student Showcase Platform (`moive-collect-to-show`)
-* **Source Code:** [github.com/moonfreeee/moive-collect-to-show](https://github.com/moonfreeee/moive-collect-to-show)
+### B. Digital Media Student Showcase Platform (`movie-collect-to-show`)
+* **Source Code:** [github.com/moonfreeee/movie-collect-to-show](https://github.com/moonfreeee/movie-collect-to-show)
 * **Stack:** Vue 3 · Vite · Responsive Frontend Architecture
 * **Scope:** Designed and built specifically for Digital Media undergraduates to publish, tag, and browse multi-format creative works across video, animation, UI design, software, audio, and illustration (20 UI prototype screens + Vue 3 frontend implementation).
 

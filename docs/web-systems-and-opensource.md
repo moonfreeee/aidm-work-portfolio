@@ -27,7 +27,7 @@
 
 ## 2. Digital Media Student Showcase Platform
 
-* **GitHub Repository:** [github.com/moonfreeee/moive-collect-to-show](https://github.com/moonfreeee/moive-collect-to-show)
+* **GitHub Repository:** [github.com/moonfreeee/movie-collect-to-show](https://github.com/moonfreeee/movie-collect-to-show)
 * **Architecture & Stack:** Vue 3 · Vite · Modular Component Layout
 * **Highlight:** Created specifically as a dedicated creative sharing hub for Digital Media undergraduates—supporting multi-category browsing (UI Design, Animation, Video Editing, Competitions, Software, Audio, Illustration), multi-format uploads, tagging, comments, and creator portfolio pages (20 UI prototype screens + Vue 3 frontend implementation).
 
