@@ -15,7 +15,7 @@ Welcome to my curated work portfolio. My work sits at the intersection of **Gene
 | # | Project | Category | Key Tools & Tech Stack | Role | Links |
 | :-: | :--- | :--- | :--- | :--- | :--- |
 | **01** | ***Hello, World!* (`你好，世界！`)** | AIGC Animated Short Film *(3rd Prize, 17th Lanqiao Cup)* | Seedance 2.0, Suno, UVR, IndexTTS, CapCut Pro | Co-Creator (Acts II & III Generation, Editing, Music, Voice Conversion) | [Watch Full Film (Google Drive)](https://drive.google.com/drive/folders/1LWziFNA9f0lehP9OboSL57JDCEuGx4Zs?usp=drive_link) · [Storyboard & Breakdown](docs/hello-world-aigc.md) |
-| **02** | **Fractal & BEME AI Smart-Glasses Ecosystem** | AI Product & Cross-Platform UI/UX Design | JS Design (即时设计), AI Voice Training UX, MCP Integration UX | UI/UX & Product Designer *(commercialized codebase under private intranet)* | [Full 14-Screen Design Gallery](docs/fractal-beme-ai-ecosystem.md) |
+| **02** | **Fractal & BEME AI Smart-Glasses Ecosystem** | AI Product & Cross-Platform UI/UX Design | JS Design (即时设计), Brand Logo & Auth UX, AI Voice Training, MCP UX | UI/UX & Product Designer *(commercialized codebase under private intranet)* | [Complete 85-Screen Design Gallery](docs/fractal-beme-ai-ecosystem.md) |
 | **03** | **Software Development Office Management System (`OA-plan`)** | Full-Stack Web App + UI/UX Prototype | Vue 3, Node.js, Express, SQL Server, REST API, JS Design | Full-Stack Developer & UI Designer | [GitHub Repository](https://github.com/moonfreeee/OA-plan) · [UI & System Walkthrough](docs/web-systems-and-opensource.md#1-software-development-office-management-system-oa-plan--stitp) |
 | **04** | **Digital Media Student Showcase Platform** | Digital Media Web Platform + UI/UX Prototype | Vue 3, Vite, Responsive UI, JS Design | Frontend Developer & UI Designer | [GitHub Repository](https://github.com/moonfreeee/movie-collect-to-show) · [UI & Platform Walkthrough](docs/web-systems-and-opensource.md#2-digital-media-student-showcase-platform) |
 | **05** | **`cc-switch-remote` (Open-Source Contribution)** | Desktop AI Tooling (P2P CLI Routing) | Tauri 2, React, TypeScript, Rust | Frontend & UX Contributor (Onboarding Guided Tour & Layout Polish) | [GitHub Repository](https://github.com/zz920/cc-switch-remote) · [Contribution Details](docs/web-systems-and-opensource.md#3-open-source-contribution-cc-switch-remote) |
@@ -45,18 +45,18 @@ Inspired by the programmer's classic first line of code (`"Hello, World!"`), thi
 
 A cross-platform AI product design suite created for a collaborative smart-glasses initiative *(note: the production engineering codebase transitioned to commercial/private intranet deployment; this portfolio showcases the complete desktop and mobile UI/UX prototypes I designed)*:
 
-* **Fractal (Desktop/Web AI Voice Assistant — 48 screens total, 8 curated):** Combines an interactive voice simulator, smart-glasses device pairing, custom AI voice-model training workflow, voice bank management, and **MCP (Model Context Protocol)** tool subscription management.
-* **BEME Futuristic Labs (Mobile Companion App — 37 screens total, 6 curated):** Extends the smart-glasses experience on mobile with multimodal AI chat (voice & image input), real-time speech translation, visual food calorie & nutrition recognition, and Bluetooth glasses discovery.
+* **Fractal (Desktop/Web AI Voice Assistant — all 48 screens included):** Combines brand logo exploration, interactive voice simulator, smart-glasses device pairing, custom AI voice-model training workflow, voice bank management, and **MCP (Model Context Protocol)** tool subscription management.
+* **BEME Futuristic Labs (Mobile Companion App — all 37 screens included):** Features the custom geometric **BEME brand identity & login flow**, multimodal AI chat (voice & image input), real-time speech translation, visual food calorie & nutrition recognition, and Bluetooth glasses discovery.
 
 | Fractal — Landing & Value Prop | Fractal — Custom AI Voice Bank | Fractal — Voice Model Training | Fractal — MCP Subscription |
 | :---: | :---: | :---: | :---: |
 | ![Fractal Landing](assets/fractal/01_landing.jpg) | ![Fractal Voice Library](assets/fractal/05_voice_library.jpg) | ![Fractal Voice Training](assets/fractal/06_custom_voice_training.jpg) | ![Fractal MCP](assets/fractal/08_mcp_subscription.jpg) |
 
-| BEME — AI Voice Chat | BEME — AI Services Hub | BEME — Real-Time Translation | BEME — Visual Calorie AI | BEME — Smart Glasses Pairing |
+| BEME — Brand Login & Logo | BEME — AI Voice Chat | BEME — Real-Time Translation | BEME — Visual Calorie AI | BEME — Smart Glasses Pairing |
 | :---: | :---: | :---: | :---: | :---: |
-| ![BEME Chat](assets/beme/02_ai_voice_chat.jpg) | ![BEME Hub](assets/beme/03_services_hub.jpg) | ![BEME Translate](assets/beme/04_live_translation.jpg) | ![BEME Calorie](assets/beme/05_calorie_recognition.jpg) | ![BEME Pairing](assets/beme/06_glasses_pairing.jpg) |
+| ![BEME Brand Login](assets/beme/00_brand_login.jpg) | ![BEME Chat](assets/beme/02_ai_voice_chat.jpg) | ![BEME Translate](assets/beme/04_live_translation.jpg) | ![BEME Calorie](assets/beme/05_calorie_recognition.jpg) | ![BEME Pairing](assets/beme/06_glasses_pairing.jpg) |
 
-👉 **[Explore Full 14-Screen Fractal & BEME Design Gallery →](docs/fractal-beme-ai-ecosystem.md)**
+👉 **[Explore Complete 85-Screen Fractal & BEME Design Gallery (All Screens Included) →](docs/fractal-beme-ai-ecosystem.md)**
 
 ---
 
@@ -85,20 +85,20 @@ A cross-platform AI product design suite created for a collaborative smart-glass
 * **Role:** Frontend & UX Contributor *(Tauri 2 + React + Rust)*
 * **Contribution:** Participated in UI/UX polish for a P2P AI CLI routing desktop application, implementing a first-run onboarding guided tour and refining frontend layout components.
 
-👉 **[View Full System & Engineering Walkthrough →](docs/web-systems-and-opensource.md)**
+👉 **[View Complete UI-to-Code Galleries (All 39 Screens) & Engineering Walkthrough →](docs/web-systems-and-opensource.md)**
 
 ---
 
 ## 04. Selected Visual & Game UI Explorations
 
-* **BLUE Fighting Game UI Concept (8 screens, 4 curated):** High-energy anime fighting-game interface exploring title screens, 2-player character selection rosters, match loading states, and in-game combat HUD layout.
-* **MaiTix Mobile Utility App (12 screens, 4 curated):** Compact rhythm-game player companion featuring B50 score lookup, profile card rendering, and modular tool navigation.
+* **BLUE Fighting Game UI Concept (all 8 screens included):** High-energy anime fighting-game interface exploring title screens, login, 2-player character selection rosters, matchmaking, loading states, and in-game combat HUD layout.
+* **MaiTix Mobile Utility App (all 9 screens + 3 custom icons included):** Compact rhythm-game player companion featuring B50 score lookup, QR binding, profile card rendering, and modular tool navigation.
 
 | BLUE — Title Screen | BLUE — Character Select | BLUE — Combat HUD | MaiTix — Main Dashboard | MaiTix — Player Card |
 | :---: | :---: | :---: | :---: | :---: |
 | ![BLUE Title](assets/blue-game/01_title.jpg) | ![BLUE Select](assets/blue-game/02_character_select.jpg) | ![BLUE HUD](assets/blue-game/04_combat_hud.jpg) | ![MaiTix Home](assets/maitix/03_dashboard.jpg) | ![MaiTix Card](assets/maitix/04_profile_card.jpg) |
 
-👉 **[View Full Visual & Game UI Gallery →](docs/ui-explorations.md)**
+👉 **[View Complete Visual & Game UI Gallery (All 20 Assets Included) →](docs/ui-explorations.md)**
 
 ---
 
