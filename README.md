@@ -111,9 +111,9 @@ A cross-platform AI product design suite created for a collaborative smart-glass
 * **Role:** Independent Creator (Game & Chart Design, UI/UX Design, and Unity C# Development)
 * **Scope:** A complete single-track, two-key cyberpunk anime rhythm game inspired by *Muse Dash* and *Taiko no Tatsujin*. Features an invincible staged onboarding tutorial (*Signal Runner*), two multi-difficulty tracks (*Ring* & *踊 - Ado*), FEVER ×2 overdrive and FULL COMBO!! celebrations, an interactive 80 BPM diagonal audio-offset calibration screen, a song-loading transition screen, and a BPM-synced 24-frame animated character showcase hub.
 
-| Title Stage Art | Loading Transition Illustration |
+| Gameplay UI & Stage Design | Loading Transition Illustration |
 | :---: | :---: |
-| ![BEAT RIOT Title](https://raw.githubusercontent.com/moonfreeee/beat-riot/main/Assets/Art/Final/UI/StageArt.png) | ![BEAT RIOT Loading](https://raw.githubusercontent.com/moonfreeee/beat-riot/main/Assets/Resources/RiotExtras/LoadingBG.png) |
+| ![BEAT RIOT Gameplay](https://raw.githubusercontent.com/moonfreeee/beat-riot/main/preview/gameplay_ui.jpg) | ![BEAT RIOT Loading](https://raw.githubusercontent.com/moonfreeee/beat-riot/main/Assets/Resources/RiotExtras/LoadingBG.png) |
 
 👉 **[Explore Full Bilingual Documentation, Source Code & Playable Release →](https://github.com/moonfreeee/beat-riot)**
 
