@@ -103,7 +103,7 @@ A cross-platform AI product design suite created for a collaborative smart-glass
 
 ---
 
-## 05. BEAT RIOT — 2D Cyberpunk Rhythm-Action Game (`2D 赛博霓虹节奏动作游戏`)
+## 05. BEAT RIOT — 2D Cyberpunk Rhythm-Action Game (`2D 赛博节奏游戏`)
 
 * **Source Code:** [github.com/moonfreeee/beat-riot](https://github.com/moonfreeee/beat-riot)
 * **Playable Build (Windows 64-bit):** [Download `BEAT_RIOT_Windows_v1.0.0.zip` (GitHub Releases)](https://github.com/moonfreeee/beat-riot/releases)
