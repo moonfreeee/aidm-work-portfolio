@@ -20,6 +20,7 @@ Welcome to my curated work portfolio. My work sits at the intersection of **Gene
 | **04** | **Digital Media Student Showcase Platform** | Digital Media Web Platform + UI/UX Prototype | Vue 3, Vite, Responsive UI, JS Design | Frontend Developer & UI Designer | [GitHub Repository](https://github.com/moonfreeee/movie-collect-to-show) · [UI & Platform Walkthrough](docs/web-systems-and-opensource.md#2-digital-media-student-showcase-platform) |
 | **05** | **`cc-switch-remote` (Open-Source Contribution)** | Desktop AI Tooling (P2P CLI Routing) | Tauri 2, React, TypeScript, Rust | Frontend & UX Contributor (Onboarding Guided Tour & Layout Polish) | [GitHub Repository](https://github.com/zz920/cc-switch-remote) · [Contribution Details](docs/web-systems-and-opensource.md#3-open-source-contribution-cc-switch-remote) |
 | **06** | **Selected Visual & Game UI Explorations** | Game UI & Mobile Utility Design | JS Design, Visual Systems, HUD Design | Independent UI Designer | [BLUE Fighting Game & MaiTix Gallery](docs/ui-explorations.md) |
+| **07** | **BEAT RIOT (`2D 赛博霓虹节奏动作游戏`)** | Interactive 2D Rhythm-Action Game *(Unity + AIGC Pipeline)* | Unity 2022.3 LTS (C#), Figma, DSP Rhythm Audio, AIGC 2D Sprite Animation | Team Lead, Game Designer, UI/UX Designer & Core Developer | [GitHub Repository](https://github.com/moonfreeee/beat-riot) · [Playable Windows Build (v1.0.0)](https://github.com/moonfreeee/beat-riot/releases) |
 
 ---
 
@@ -102,6 +103,22 @@ A cross-platform AI product design suite created for a collaborative smart-glass
 
 ---
 
+## 05. BEAT RIOT — 2D Cyberpunk Rhythm-Action Game (`2D 赛博霓虹节奏动作游戏`)
+
+* **Source Code:** [github.com/moonfreeee/beat-riot](https://github.com/moonfreeee/beat-riot)
+* **Playable Build (Windows 64-bit):** [Download `BEAT_RIOT_Windows_v1.0.0.zip` (GitHub Releases)](https://github.com/moonfreeee/beat-riot/releases)
+* **Stack:** Unity 2022.3 LTS (C#) · Figma-to-UGUI Procedural UI · DSP Audio Synchronization · AIGC 2D Sprite Animation Pipeline
+* **Role:** Team Lead, Game & Chart Designer, UI/UX Designer, and Core Unity Developer
+* **Scope:** A complete single-track, two-key cyberpunk rhythm-action game inspired by *Muse Dash* and *Taiko no Tatsujin*. Features an invincible staged onboarding tutorial (*Signal Runner*), two multi-difficulty tracks (*Ring* & *踊 - Ado*), FEVER ×2 overdrive and FULL COMBO!! celebrations, an interactive 80 BPM diagonal audio-offset calibration screen, a song-loading transition screen, and a BPM-synced 24-frame animated character showcase hub.
+
+| Title Stage Art | Loading Transition Illustration |
+| :---: | :---: |
+| ![BEAT RIOT Title](https://raw.githubusercontent.com/moonfreeee/beat-riot/main/Assets/Art/Final/UI/StageArt.png) | ![BEAT RIOT Loading](https://raw.githubusercontent.com/moonfreeee/beat-riot/main/Assets/Resources/RiotExtras/LoadingBG.png) |
+
+👉 **[Explore Full Bilingual Documentation, Source Code & Playable Release →](https://github.com/moonfreeee/beat-riot)**
+
+---
+
 ## Honors, Awards & Media Qualifications
 
 *(Official scanned certificates are compiled in the submitted PDF portfolio for admissions review.)*
@@ -111,3 +128,4 @@ A cross-platform AI product design suite created for a collaborative smart-glass
 * **Third Prize** — "English Association Cup" English Dubbing Competition, Tongda College of NJUPT *(May 2025)*
 * **Academic Progress Award** — 2023–2024 Academic Year, Tongda College of NJUPT *(Dec 2024)*
 * **Broadcasting Department Staff** — "Voice of Tongda" Campus Radio Station, Tongda College of NJUPT *(Sep 2023 – Sep 2024)*
+
